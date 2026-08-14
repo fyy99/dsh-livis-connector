@@ -1,0 +1,18 @@
+node_modules/
+coverage/
+.DS_Store
+*.tgz
+*.log
+.env
+.env.*
+!.env.example
+
+# 本地 DSH / Livis 运行状态与凭据
+.dsh/
+.dsh-home/
+.dsh-livis-connector/
+livis/
+tokens.json
+identity.json
+jobs.json
+messages.db*
